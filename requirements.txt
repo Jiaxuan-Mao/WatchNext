@@ -12,3 +12,8 @@ matplotlib>=3.9
 # you a CPU build.
 torch>=2.2
 transformers>=4.40
+
+# Used by the visualization export scripts
+scipy>=1.11
+networkx>=3.2
+umap-learn>=0.5
