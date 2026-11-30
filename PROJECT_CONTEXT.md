@@ -150,3 +150,9 @@
 
 - Added a final “Project source” section to the homepage with direct links to the data cleaning and analysis code in `src/` and the complete visualization source in `docs/`.
 - Linked the section heading to the full WatchNext GitHub repository and matched the existing responsive cinematic styling.
+
+## 2026-11-30 — Personal repository copy
+
+- Prepared a separate copy for Jiaxuan-Mao's personal GitHub account, preserving the team's full 40-commit history and contributor attribution. Kept the original team repository and desktop working tree untouched.
+- Included the team's latest README and dependency update; excluded eight local, untracked poster drafts at the user's request.
+- Corrected the README's Node test command from a directory argument to `node --test tests/*.test.js`, which runs all 50 tests successfully in the current environment.

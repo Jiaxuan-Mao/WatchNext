@@ -87,7 +87,7 @@ python -m http.server 8000
 Requires Node.js 18+ (uses the built-in test runner):
 
 ```bash
-node --test tests/
+node --test tests/*.test.js
 ```
 
 ### Rebuild the data (optional)
