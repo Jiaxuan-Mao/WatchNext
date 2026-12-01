@@ -128,7 +128,7 @@ The processed data and exported JSON are already committed, so this is only need
 
 Developed by **blackcatyu (Muyu)** and **Jiaxuan Mao** for STATS 401 at Duke Kunshan University, Fall 2026.
 
-- **Jiaxuan Mao:** TMDB API data acquisition and preprocessing, including movie metadata, cast, directors, keywords, and audience reviews; development of the Actor–Director Collaboration Network, Career Timeline, Genre Profile, and Genre Ratings Heatmap; calculation of vote-weighted ratings and genre-by-year statistics; implementation of interactive filtering, visual highlighting, animated transitions, and linked views; overall website layout, visual styling, and A1 poster design.
+- **Jiaxuan Mao:** TMDB API data acquisition and preprocessing, including movie metadata, cast, directors, keywords, and audience reviews; development of the Actor–Director Collaboration Network, Career Timeline, Genre Profile, and Genre Ratings Heatmap; calculation of vote-weighted ratings and genre-by-year statistics; implementation of interactive features and design of the website and A1 poster.
 
 - **blackcatyu (Muyu):** MovieLens and TMDB data processing and integration, audience similarity analysis, review sentiment analysis, and keyword extraction; development of the Movie Universe, Audience Network, and Performance & Discussion Scatterplot; homepage storytelling and interactive annotations.
 
