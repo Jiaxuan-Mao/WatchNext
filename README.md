@@ -124,12 +124,15 @@ The processed data and exported JSON are already committed, so this is only need
 - TMDB vote count reflects activity on one platform, not total popularity.
 - Many films have few reviews, and sentiment models can misread dark subject matter.
 
-## Team
+## Team Contributions
 
-Built by **blackcatyu** and **Jiaxuan Mao** for STATS 401 at Duke Kunshan University, Fall 2026.
+Developed by **blackcatyu (Muyu)** and **Jiaxuan Mao** for STATS 401 at Duke Kunshan University, Fall 2026.
 
-- **blackcatyu:** data pipeline (MovieLens cleaning, TMDB collection, review sentiment and keywords), Movie Universe, Audience Network, Performance & Discussion Scatterplot
-- **Jiaxuan Mao:** Collaboration Network with Career Timeline, Genre Ratings Heatmap, cross-view interactions and story integration
+- **Jiaxuan Mao:** TMDB API data acquisition and preprocessing, including movie metadata, cast, directors, keywords, and audience reviews; development of the Actor–Director Collaboration Network, Career Timeline, Genre Profile, and Genre Ratings Heatmap; calculation of vote-weighted ratings and genre-by-year statistics; implementation of interactive filtering, visual highlighting, animated transitions, and linked views; overall website layout, visual styling, and A1 poster design.
+
+- **blackcatyu (Muyu):** MovieLens and TMDB data processing and integration, audience similarity analysis, review sentiment analysis, and keyword extraction; development of the Movie Universe, Audience Network, and Performance & Discussion Scatterplot; homepage storytelling and interactive annotations.
+
+Both contributed to project conceptualization, research question formulation, system integration, debugging, result interpretation, documentation, and presentation.
 
 ## Acknowledgments
 
