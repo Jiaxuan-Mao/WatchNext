@@ -20,7 +20,7 @@ WatchNext is an interactive data story about what makes audiences love a movie, 
 
 | View | What it shows | Page |
 |---|---|---|
-| **Movie Universe** | All 2,914 movies placed by shared audience (Jaccard overlap + UMAP), colored by genre or decade | [viz1.html](https://blackcatyu.github.io/WatchNext/viz1.html) |
+| **Movie Universe** | 2,759 movies with MovieLens ratings placed by audience overlap (Jaccard + UMAP), plus 155 without audience data placed by content similarity; colored by genre or decade | [viz1.html](https://blackcatyu.github.io/WatchNext/viz1.html) |
 | **Audience Network** | Closest audience neighbors of one selected movie, with shared genres, people and keywords | [viz1.html#movie=287699](https://blackcatyu.github.io/WatchNext/viz1.html#movie=287699) |
 | **Performance & Discussion Scatterplot** | Rating vs. era-adjusted discussion or review sentiment; bubble size = revenue | [viz2.html](https://blackcatyu.github.io/WatchNext/viz2.html) |
 | **Collaboration Network** | 318 actors and directors linked by repeat collaborations, with a Career Timeline and Genre Profile for each person | [viz3.html](https://blackcatyu.github.io/WatchNext/viz3.html) |
@@ -120,7 +120,7 @@ The processed data and exported JSON are already committed, so this is only need
 ## Limitations
 
 - The dataset favors popular titles with many MovieLens ratings or TMDB votes.
-- MovieLens ends in October 2023, so 155 newer movies are placed by content rather than audience overlap.
+- MovieLens ratings end in October 2023. The 155 movies without usable MovieLens audience data (mostly 2023–2026 releases) are placed by content similarity rather than audience overlap.
 - TMDB vote count reflects activity on one platform, not total popularity.
 - Many films have few reviews, and sentiment models can misread dark subject matter.
 
